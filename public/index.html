@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#86cbe0">
+<title>Der Terminikolaus</title>
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="vendor/lilita-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="vendor/atkinson-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body class="spieler">
+<div id="buehne"><canvas id="bild"></canvas></div>
+
+<header id="hud" hidden>
+  <div class="wert"><small>Platz</small><b id="rang">–</b></div>
+  <div class="wert mitte"><small id="rundentitel"></small><b id="punkte">0</b></div>
+  <div class="wert rechts"><small>Entsorgt</small><b id="entsorgt">0</b></div>
+  <div id="zeit"><i></i></div>
+</header>
+
+<section id="thesis" hidden>
+  <div id="stand"><div id="lauf"></div><div id="siegel"></div></div>
+  <div id="papier"></div>
+  <button id="thesisabgabe" class="knopf" disabled>Abgeben!</button>
+</section>
+
+<div id="rufe" aria-live="polite"></div>
+<div id="antwort" hidden></div>
+<button id="abgeben" class="knopf" hidden>Abgeben</button>
+<div id="ansage" hidden></div>
+
+<main id="karte">
+  <section id="beitritt">
+    <h1 class="logo"><span>Der</span>Terminikolaus</h1>
+    <p>Er wirft Tannenbäume auf Wörter, die nichts sagen.</p>
+    <form id="formular">
+      <input id="name" maxlength="16" placeholder="Dein Spielname" autocomplete="off" autocapitalize="words" enterkeyhint="go" aria-label="Spielname">
+      <button class="knopf">Mitspielen</button>
+    </form>
+    <p class="klein">Der Name steht auf dem Beamer. Nimm nicht deinen echten.</p>
+    <a class="leise" href="solo.html">Allein spielen</a>
+  </section>
+  <section id="inhalt" hidden></section>
+</main>
+
+<script type="module" src="spieler.js"></script>
+</body>
+</html>

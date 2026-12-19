@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Der Terminikolaus – Beamer</title>
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="vendor/lilita-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="vendor/atkinson-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body class="beamer">
+<div id="buehne"><canvas id="bild"></canvas>
+  <div id="kopf"><b id="rundentitel"></b><span>Slop entsorgt <b id="tonne">0</b></span><div id="zeit"><i></i></div></div>
+  <div id="bossbalken" hidden><div><i></i></div></div>
+  <div id="rennen" hidden><div id="ziel"><b>Abgabe</b></div><div id="bahnen"></div><p id="rennstand"></p></div>
+  <div id="rufe"></div>
+  <div id="antwort" hidden></div>
+  <div id="ansage" hidden></div>
+  <div id="tafel" hidden></div>
+</div>
+<aside>
+  <div id="einladung">
+    <div id="qr"></div>
+    <div><small>Mitspielen</small><b id="adresse"></b></div>
+  </div>
+  <h2>Bestenliste <span id="anzahl">0</span></h2>
+  <ol id="liste"></ol>
+  <footer id="leitung" hidden>
+    <button id="weiter" class="knopf">Start</button>
+    <button id="ton" class="leise">Ton an</button>
+    <button id="neu" class="leise">Neues Spiel</button>
+  </footer>
+</aside>
+<script type="module" src="beamer.js"></script>
+</body>
+</html>

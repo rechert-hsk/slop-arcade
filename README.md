@@ -80,6 +80,9 @@ Der Befehl lässt 30 Testspieler mitspielen. Startet der Server mit `TEMPO=2`, l
 | `public/szene.js`, `public/figuren.js` | Ablauf und Zeichnung auf der 2D-Leinwand |
 | `public/spieler.js`, `public/beamer.js`, `public/solo.js` | die drei Ansichten |
 
-## Fremdcode
+## Lizenz
 
-In `public/vendor` liegen qrcode-generator 2.0.4 (MIT) und die Schriften Lilita One und Atkinson Hyperlegible (SIL Open Font License, Lizenztexte im selben Ordner).
+Code und Texte stehen unter der MIT-Lizenz, siehe `LICENSE`. Für den Ordner `public/vendor` gelten eigene Lizenzen:
+
+- qrcode-generator 2.0.4: MIT
+- Schriften Lilita One und Atkinson Hyperlegible: SIL Open Font License, Lizenztexte im selben Ordner
